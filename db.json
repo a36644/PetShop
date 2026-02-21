@@ -1,0 +1,342 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "CatRangs",
+      "description": "Mo ta 1",
+      "price": 100000,
+      "image": "catfood.jpg",
+      "category": "Thức ăn",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Súp Thưởng",
+      "description": "Mo ta 2",
+      "price": 1000,
+      "image": "catfood.jpg",
+      "category": "Thức ăn",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "Cỏ Mèo",
+      "description": "Mo ta 3",
+      "price": 10000,
+      "image": "catfood.jpg",
+      "category": "Thức ăn",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "Cát vệ sinh",
+      "description": "Mo ta 3",
+      "price": 50000,
+      "image": "vesinh.png",
+      "category": "Vệ sinh",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "name": "Chậu vệ sinh",
+      "description": "Mo ta 3",
+      "price": 80000,
+      "image": "vesinh.png",
+      "category": "Vệ sinh",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "name": "Xẻng nhựa mini",
+      "description": "Mo ta 3",
+      "price": 10000,
+      "image": "vesinh.png",
+      "category": "Vệ sinh",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "name": "Cần câu mèo",
+      "description": "Mo ta 3",
+      "price": 8000,
+      "image": "phukien.png",
+      "category": "Phụ kiện",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "name": "Bàn cào móng",
+      "description": "Mo ta 3",
+      "price": 15000,
+      "image": "phukien.png",
+      "category": "Phụ kiện",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "name": "Lật đật đầu chuột",
+      "description": "Mo ta 3",
+      "price": 12000,
+      "image": "phukien.png",
+      "category": "Phụ kiện",
+      "stock": 1000,
+      "sold": 100,
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "name": "Xịt dưỡng lông",
+      "description": "Mo ta 3",
+      "price": 295000,
+      "image": "suckhoe.png",
+      "category": "Sức khỏe",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 11,
+      "name": "Dầu cá hồi",
+      "description": "Mo ta 3",
+      "price": 220000,
+      "image": "suckhoe.png",
+      "category": "Sức khỏe",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 12,
+      "name": "Canxi Nano Plus Q8",
+      "description": "Mo ta 3",
+      "price": 65000,
+      "image": "suckhoe.png",
+      "category": "Sức khỏe",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 13,
+      "name": "Hạt giống cỏ mèo",
+      "description": "Mo ta 3",
+      "price": 35000,
+      "image": "suckhoe.png",
+      "category": "Sức khỏe",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 14,
+      "name": "Tắm cắt tỉa",
+      "description": "Mo ta 3",
+      "price": 400000,
+      "image": "spa.png",
+      "category": "Spa",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 15,
+      "name": "Nhuộm lông",
+      "description": "Mo ta 3",
+      "price": 100000,
+      "image": "spa.png",
+      "category": "Spa",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 15,
+      "name": "Cắt và mài móng",
+      "description": "Mo ta 3",
+      "price": 50000,
+      "image": "spa.png",
+      "category": "Spa",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 16,
+      "name": "Combo tắm cạo lông",
+      "description": "Mo ta 3",
+      "price": 400000,
+      "image": "spa.png",
+      "category": "Spa",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 17,
+      "name": "Mèo Anh lông ngắn màu xám xanh",
+      "description": "Mo ta 3",
+      "price": 8000000,
+      "image": "boss.png",
+      "category": "Boss",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 18,
+      "name": "Mèo Anh lông ngắn màu Bicolor",
+      "description": "Mo ta 3",
+      "price": 10000000,
+      "image": "boss.png",
+      "category": "Boss",
+      "stock": 1000,
+      "sold": 100,
+      "status": "out_of_stock"
+    },
+    {
+      "id": 19,
+      "name": "Mèo Munchkin lông ngắn màu Bicolor",
+      "description": "Mo ta 3",
+      "price": 13000000,
+      "image": "boss.png",
+      "category": "Boss",
+      "stock": 1000,
+      "sold": 100,
+      "status": "inactive"
+    },
+    {
+      "id": 20,
+      "name": "Mèo Munchkin lông ngắn màu Silver",
+      "description": "Mo ta 3",
+      "price": 15000000,
+      "image": "boss.png",
+      "category": "Boss",
+      "stock": 1000,
+      "sold": 100,
+      "status": "inactive"
+    },
+    {
+      "id": 21,
+      "name": "Mèo Munchkin chân ngắn màu Golden",
+      "description": "Mo ta 3",
+      "price": 25000000,
+      "image": "boss.png",
+      "category": "Boss",
+      "stock": 1000,
+      "sold": 100,
+      "status": "inactive"
+    },
+    {
+      "id": 22,
+      "name": "Ví dài in hình mèo may mắn",
+      "description": "Mo ta 3",
+      "price": 850000,
+      "image": "sen.png",
+      "category": "Sen",
+      "stock": 1000,
+      "sold": 100,
+      "status": "inactive"
+    },
+    {
+      "id": 23,
+      "name": "Khăn tay hình mèo đen",
+      "description": "Mo ta 3",
+      "price": 200000,
+      "image": "sen.png",
+      "category": "Sen",
+      "stock": 1000,
+      "sold": 100,
+      "status": "inactive"
+    },
+    {
+      "id": 24,
+      "name": "Áo dài thêu tay họa tiết lông xù",
+      "description": "Mo ta 3",
+      "price": 200000,
+      "image": "sen.png",
+      "category": "Sen",
+      "stock": 1000,
+      "sold": 100,
+      "status": "inactive"
+    }
+  ],
+  "cart": [
+    {
+      "productId": 9,
+      "name": "Lật đật đầu chuột",
+      "price": 12000,
+      "quantity": 2,
+      "image": "phukien.png",
+      "check": false,
+      "id": 3
+    },
+    {
+      "productId": 8,
+      "name": "Bàn cào móng",
+      "price": 15000,
+      "quantity": 1,
+      "image": "phukien.png",
+      "check": true,
+      "id": 4
+    },
+    {
+      "productId": 16,
+      "name": "Combo tắm cạo lông",
+      "price": 400000,
+      "quantity": 1,
+      "image": "spa.png",
+      "check": true,
+      "id": 5
+    }
+  ],
+  "user": [
+    {
+      "id": 1,
+      "user_name": "user_name1",
+      "email": "user1@gmail.com",
+      "password": "user1",
+      "cart": [
+        {
+          "productId": 3,
+          "name": "Cỏ Mèo",
+          "price": 10000,
+          "quantity": 1,
+          "image": "catfood.jpg",
+          "check": false
+        },
+        {
+          "productId": 2,
+          "name": "Súp Thưởng",
+          "price": 1000,
+          "quantity": 3,
+          "image": "catfood.jpg",
+          "check": false
+        },
+        {
+          "productId": 9,
+          "name": "Lật đật đầu chuột",
+          "price": 12000,
+          "quantity": 1,
+          "image": "phukien.png",
+          "check": false
+        }
+      ]
+    }
+  ]
+}

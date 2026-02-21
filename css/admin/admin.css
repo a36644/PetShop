@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.admin {
+    display: flex;
+}
+
+#admin-sidebar {
+    width: 278px;
+    min-height: 100vh;
+    border: 1px solid #E5E7EB;
+}
+
+#admin-content {
+    padding: 24px;
+    background-color: #f3f4f6;
+    min-height: calc(100vh - 64px);
+}
+
+.admin-layout {
+    flex: 1;
+}

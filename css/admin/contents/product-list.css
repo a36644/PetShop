@@ -1,0 +1,337 @@
+.content-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.content-header i {
+    color: #2196f3;
+    font-size: 28px;
+    margin-right: 8px;
+}
+
+.content-header h1 {
+    font-size: 24px;
+    color: #c81e1e;
+    margin-top: -2px;
+    text-transform: uppercase;
+}
+
+.content-main {
+    position: relative;
+    min-height: 790px;
+    margin-top: 12px;
+    padding: 16px;
+    background-color: #fff;
+    box-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.05),
+        0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.search-add {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    margin-bottom: 8px;
+}
+
+.search-box {
+    position: relative;
+    width: 40%;
+}
+
+.search-icon {
+    display: flex;
+    position: absolute;
+    align-items: center;
+    pointer-events: none;
+    top: 0;
+    bottom: 0;
+}
+
+.search-icon i {
+    display: block;
+    padding-left: 12px;
+    font-size: 16px;
+    color: rgb(107, 114, 128);
+}
+
+.search-box input {
+    padding: 16px;
+    padding-left: 40px;
+    width: 100%;
+    font-size: 14px;
+    line-height: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline-color: #3f83f8;
+}
+
+.search-box button {
+    position: absolute;
+    inset-inline-end: 10px;
+    bottom: 10px;
+}
+
+.btn-primary {
+    background-color: #1a56db;
+    border-radius: 8px;
+    color: white;
+    line-height: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #1e429f;
+    transition: 0.2s;
+}
+
+.btn-primary:focus {
+    outline: #a4cafe;
+}
+
+.table-products {
+    width: 100%;
+    color: #6b7280;
+    font-size: 12px;
+    line-height: 16px;
+    border-collapse: collapse;
+    border: none;
+}
+
+.table-products thead {
+    color: #374151;
+    background-color: #f9fafb;
+}
+
+
+.table-products thead tr th {
+    padding: 16px 24px;
+}
+
+.product-name {
+    text-align: start;
+    width: 400px;
+}
+
+.product-price {
+    width: 170px;
+}
+
+.product-category {
+    width: 160px;
+}
+
+.product-id {
+    width: 24px;
+}
+
+tbody tr:hover {
+    background-color: #f3f4f6;
+}
+
+tbody tr td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #d1d5db;
+    text-align: center;
+}
+
+.product-column {
+    display: flex;
+    align-items: center;
+}
+
+.img-table {
+    height: 30px;
+    width: 30px;
+}
+
+.btn-update,
+.btn-remove {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    margin: 0 5px;
+    font-size: 12px;
+    font-weight: inherit;
+}
+
+.btn-update {
+    color: #1c64f2;
+}
+
+.btn-remove {
+    color: #e02424;
+}
+
+.active {
+    color: #22c55e
+}
+
+.out_of_stock {
+    color: #fb8c00;
+}
+
+.inactive {
+    color: #ef4444;
+}
+
+.product-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    z-index: 1000;
+}
+
+.product-modal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-modal .overlay {
+    position: absolute;
+    inset: 0;
+    background-color: #4b5563;
+    opacity: 0.5;
+}
+
+.product-form {
+    position: relative;
+    background: #fff;
+    width: 500px;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+.form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 20px;
+    border-bottom: 1px solid #dbe6fd;
+}
+
+.form-title {
+    font-size: 18px;
+    color: #111827;
+    font-weight: 600;
+}
+
+.form-header i {
+    font-size: 22px;
+    color: #b9c2d4;
+    transition: 0.2s;
+}
+
+.form-header i:hover {
+    cursor: pointer;
+    color: #4c5568;
+    transition: 0.2s;
+}
+
+.form-body {
+    padding: 20px;
+}
+
+.form-inp {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-inp label {
+    color: #111827;
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.form-inp input {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    width: 100%;
+    display: block;
+    font-size: 14px;
+    color: #111827;
+    outline-color: #1a56db;
+}
+
+.category-status,
+.price-stock {
+    display: flex;
+}
+
+.category,
+.status,
+.price,
+.stock {
+    flex: 1;
+}
+
+.category,
+.price {
+    margin-right: 16px;
+}
+
+.category-status select {
+    padding: 10px;
+    outline-color: #1a56db;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+}
+
+.category-status select:focus {
+    border-color: #1a56db;
+}
+
+.form-footer {
+    padding: 20px;
+    padding-top: 0;
+    text-align: right;
+}
+
+.error {
+    color: rgb(255, 46, 46);
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.red {
+    color: rgb(255, 46, 46);
+}
+
+.pagination {
+    position: absolute;
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.pagination button {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+}
+
+.pagination button.active {
+    background: #1677ff;
+    color: #fff;
+    border-color: #1677ff;
+}
+
+.pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

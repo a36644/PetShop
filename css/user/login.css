@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+.login-page {
+    min-height: 100vh;
+    background-image: url("/image/login6.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Lớp phủ làm tối ảnh */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+.login-box {
+    position: relative;
+    z-index: 2;
+    width: 360px;
+    padding: 30px;
+    border-radius: 14px;
+
+    /* Glass effect */
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    color: #fff;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #444444;
+    outline: none;
+    background: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #fda9b0;
+}
+
+.form-group .error-block {
+    display: block;
+    font-size: 10px;
+    margin-left: 5px;
+    height: 10px;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ff7a18;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #ff5c00;
+}
+
+.register-text {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #ffd6a0;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}

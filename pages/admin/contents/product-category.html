@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/admin/contents/product-list.css">
+    <title>Product Category</title>
+</head>
+
+<body>
+    <div class="content-header">
+        <i class="fa-solid fa-circle-info"></i>
+        <h1>Product Category</h1>
+    </div>
+    <div class="content-main">
+        <div>
+            <div class="search-add">
+                <div class="search-box">
+                    <div class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <input type="text" name="" id="" placeholder="Tên Sản Phẩm...">
+                    <button class="btn-primary">
+                        Tìm kiếm
+                    </button>
+                </div>
+                <button class="btn-primary btn-add-prd">Thêm Sản Phẩm</button>
+            </div>
+            <table class="table-products">
+                <thead>
+                    <tr>
+                        <th class="product-id">ID</th>
+                        <th>Danh mục</th>
+                        <th>Tổng số sản phẩm</th>
+                        <th>Đã bán</th>
+                        <th>Doanh thu</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody class="product-category">
+                </tbody>
+            </table>
+        </div>
+        <div class="pagination"></div>
+
+        <!-- Modal them -->
+        <div class="product-modal" id="productModalAdd">
+            <div class="overlay"></div>
+            <div class="product-form">
+                <div class="form-header">
+                    <h2 class="form-title">Thêm sản phẩm</h2>
+                    <i class="fa-solid fa-xmark close"></i>
+                </div>
+                <div class="form-body">
+                    <div class="form-inp">
+                        <label for="product-name">Tên sản phẩm <span class="red">*</span></label>
+                        <input type="text" name="product-name" id="" placeholder="Tên sản phẩm">
+                        <span class="error"></span>
+                    </div>
+                    <div class="category-status">
+                        <div class="form-inp category">
+                            <label for="product-category">Danh mục <span class="red">*</span></label>
+                            <select name="product-category" id="product-category">
+                                <option value="" hidden></option>
+                                <option value="thuc_an">Thức ăn</option>
+                                <option value="phu_kien">Phụ kiện</option>
+                                <option value="ve_sinh">Vệ sinh</option>
+                            </select>
+                            <span class="error"></span>
+                        </div>
+                        <div class="form-inp status">
+                            <label for="product-status">Trạng thái <span class="red">*</span></label>
+                            <select name="product-status" id="product-status">
+                                <option value="" hidden></option>
+                                <option value="active">Đang bán</option>
+                                <option value="out_of_stock">Hết hàng</option>
+                                <option value="inactive">Ngừng kinh doanh</option>
+                            </select>
+                            <span class="error"></span>
+                        </div>
+                    </div>
+                    <div class="price-stock">
+                        <div class="form-inp price">
+                            <label for="product-price">Giá <span class="red">*</span></label>
+                            <input type="text" name="product-price" placeholder="Giá">
+                            <span class="error"></span>
+                        </div>
+                        <div class="form-inp stock">
+                            <label for="product-stock">Tồn kho <span class="red">*</span></label>
+                            <input type="text" name="product-stock" placeholder="Số lượng">
+                            <span class="error"></span>
+                        </div>
+                    </div>
+                    <div class="form-inp">
+                        <label for="product-image">Ảnh đại diện <span class="red">*</span></label>
+                        <input type="file" name="product-image">
+                        <span class="error"></span>
+
+                    </div>
+                    <div class="form-inp">
+                        <label for="product-decreption">Mô tả <span class="red">*</span></label>
+                        <input type="text" name="product-decreption" placeholder="Mô tả ngắn">
+                        <span class="error"></span>
+                    </div>
+                </div>
+                <div class="form-footer">
+                    <button class="btn-primary btn-add">Thêm mới</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

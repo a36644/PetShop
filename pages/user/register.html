@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="../../css/user/login.css">
+</head>
+
+<body class="login-page">
+    <div class="overlay"></div>
+
+    <div class="login-box">
+        <h2>Đăng ký</h2>
+
+        <form id="register-form">
+            <div class="form-group">
+                <input type="text" name="register-name" placeholder="Họ và tên">
+                <span class="error-block"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="email" name="register-email" placeholder="Email">
+                <span class="error-block"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="password" name="register-password" placeholder="Mật khẩu">
+                <span class="error-block"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="password" name="register-repassword" placeholder="Nhập lại mật khẩu">
+                <span class="error-block"></span>
+            </div>
+
+            <button type="submit" class="btn-login">
+                Tạo tài khoản
+            </button>
+
+            <p class="register-text">
+                Đã có tài khoản?
+                <a href="login.html">Đăng nhập</a>
+            </p>
+        </form>
+    </div>
+    <script type="module" src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+* {
+    color: #593928;
+}
+
+input,
+button {
+    font-family: cursive;
+}
+
+p {
+    margin: 0;
+}
+
+.red {
+    color: #ff7d7b;
+}
+
+.checkout-wrap {
+    margin-top: 30px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("/image/animation9.1.gif");
+}
+
+.title h1 {
+    margin: 7px;
+    font-size: 54px;
+    height: 79px;
+    background-color: #f7f7f3;
+}
+
+.checkout {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+.order-information,
+.review-cart {
+    padding: 60px 80px;
+    height: max-content;
+    width: calc(50% - 20px);
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.review-cart ul {
+    margin-bottom: 40px;
+}
+
+.header-inf,
+.header-review {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.body-inf {
+    margin: 20px 0;
+}
+
+.inp-block {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.inp-block label {
+    margin-bottom: 5px;
+}
+
+.inp-block input,
+.inp-block select,
+.address input {
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid rgb(199, 199, 201);
+    outline: none;
+    transition: 0.1s;
+}
+
+.error-block {
+    color: #ff7d7b;
+    font-size: 12px;
+    margin: 2px 0 0 2px;
+}
+
+.inp-block input:focus,
+.inp-block select:focus,
+.address input:focus {
+    border-color: #806759;
+    transition: 0.1s;
+}
+
+.inp-block select {
+    padding: 14px;
+}
+
+.address {
+    display: flex;
+    justify-content: space-between;
+}
+
+.address div {
+    width: 32%;
+}
+
+.address input {
+    margin-top: 5px;
+    width: 100%;
+}
+
+#agree {
+    transform: scale(1.2);
+    cursor: pointer;
+    border: none;
+    accent-color: #593928;
+}
+
+.review-cart li {
+    display: flex;
+    height: 100px;
+    margin-bottom: 20px;
+}
+
+.product-image {
+    height: 100%;
+    border: 1px solid rgb(199, 199, 201);
+    border-radius: 5px;
+}
+
+.product-info {
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.review-name {
+    font-size: 18px;
+}
+
+.review-name,
+.review-quantity {
+    margin: 0;
+}
+
+.review-quantity {
+    font-size: 12px;
+    color: gray;
+}
+
+.review-sum {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.discount-input {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    margin-bottom: 30px;
+    border: 1px solid rgb(199, 199, 201);
+    border-radius: 5px;
+}
+
+.discount-input label {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.coupon-image {
+    height: 30px;
+    opacity: 0.5;
+}
+
+.discount-input input {
+    outline: none;
+    border: none;
+    font-size: 18px;
+    flex: 1;
+}
+
+.discount-input button {
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+    padding: 10px 20px;
+    font-size: 18px;
+    transition: 0.1s;
+}
+
+.discount-input button:hover {
+    cursor: pointer;
+    color: #ff7d7b;
+}
+
+.cost-detail-box {
+    margin-bottom: 30px;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.detail p {
+    margin: 0;
+}
+
+.text-gray {
+    color: gray;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.final-cost {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.pay-now-btn {
+    width: 100%;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 20px 0;
+    background-color: #745c4b;
+    transition: 0.2s;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.pay-now-btn:hover {
+    background-color: #ffa4a2;
+    transition: 0.2s;
+    cursor: pointer;
+}

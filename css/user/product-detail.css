@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+}
+
+.prd-detail-wrapper {
+    background-color: white;
+    display: flex;
+    padding: 30px;
+}
+
+.prd-detail-img .img-show {
+    width: 600px;
+    box-shadow: 0 0 5px rgb(0, 0, 0, 0.4);
+}
+
+.img-list {
+    display: flex;
+    width: 600px;
+    justify-content: space-between;
+}
+
+.img-list img {
+    width: 33%;
+    box-shadow: 0 0 2px rgb(0, 0, 0, 0.4);
+}
+
+.prd-detail-text {
+    flex: 1;
+    margin-left: 50px;
+}
+
+.prd-detail-name {
+    color: #593928;
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.prd-detail-price {
+    font-size: 24px;
+    color: gray;
+}
+
+.rating {
+    color: #d1d5db;
+    font-size: 18px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid;
+}
+
+.star.filled {
+    color: #facc15;
+}
+
+.decription-short {
+    margin-top: 15px;
+}
+
+.prd-detail-quanlity {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.quanlity-text {
+    color: rgb(105, 105, 105);
+    margin-bottom: 15px;
+}
+
+.div-total {
+    border: 1px solid #ebebeb;
+    width: max-content;
+}
+
+.div-total button {
+    border: none;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    transition: 0.1s;
+    background-color: #ebebeb;
+    opacity: 0.5;
+}
+
+.div-total button:hover {
+    opacity: 1;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.inp-quanlity {
+    width: 48px;
+    height: 40px;
+    border: none;
+    outline: none;
+    text-align: center;
+    font-size: 18px;
+}
+
+.btn-action {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-add-cart,
+.btn-buy-now {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: none;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.4);
+    transition: 0.1s;
+}
+
+.btn-add-cart {
+    background-color: #f39997;
+    color: white;
+}
+
+.btn-buy-now {
+    background-color: #7a6150;
+    color: white;
+}
+
+.btn-add-cart:hover,
+.btn-buy-now:hover {
+    cursor: pointer;
+    transform: translateY(4px);
+    box-shadow: 0 0px 2px rgb(0, 0, 0, 0.4);
+    transition: 0.1s;
+}

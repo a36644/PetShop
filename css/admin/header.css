@@ -1,0 +1,78 @@
+.admin-header {
+    display: flex;
+    padding: 0 24px;
+    height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #9b1c1c;
+}
+
+.admin-header__title {
+    margin-left: 16px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #CBD5E1;
+    text-transform: uppercase;
+}
+
+.admin-header__rigth i {
+    font-weight: 900;
+    color: #fff;
+    font-size: 20px;
+}
+
+.admin-header__rigth a {
+    text-decoration-line: none;
+}
+
+.admin-header__username {
+    position: relative;
+    color: #CBD5E1;
+    margin-left: 16px;
+}
+
+.admin-header__username:hover .user-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transition: 0.1s;
+}
+
+.user-dropdown {
+    position: absolute;
+    text-align: center;
+    right: 0;
+    background-color: #fff;
+    min-width: 235px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.1s;
+    box-shadow: 0 20px 25px -5px rgb(0, 0, 0, 0.1), 0 8px 10px -6px rgb(0, 0, 0, 0.1);
+    border-radius: 2px;
+    z-index: 100;
+}
+
+.user-dropdown p {
+    text-transform: uppercase;
+    padding: 20px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(75, 85, 99, 0.8);
+    cursor: auto;
+}
+
+.user-dropdown button {
+    font-size: 14px;
+    font-weight: 600;
+    width: 90%;
+    padding: 10px 16px;
+    background-color: #fff;
+    color: rgb(155, 28, 28, 0.9);
+    margin-bottom: 10px;
+    border: 1px solid rgb(200, 30, 30);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.user-dropdown button:hover {
+    background-color: rgb(253 242 242);
+}
